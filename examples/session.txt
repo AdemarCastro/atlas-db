@@ -1,0 +1,7 @@
+$ atlasdb --db data/atlas.db put user:1 "Ada Lovelace"
+$ atlasdb --db data/atlas.db put user:2 "Grace Hopper"
+$ atlasdb --db data/atlas.db get user:1
+Ada Lovelace
+$ atlasdb --db data/atlas.db delete user:2
+$ atlasdb --db data/atlas.db compact
+
